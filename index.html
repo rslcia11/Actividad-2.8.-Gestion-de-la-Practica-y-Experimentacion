@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Partículas Interactivo - Canvas API</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="canvas"></canvas>
+    
+    <!-- Panel de información -->
+    <div class="info-panel" id="infoPanel">
+        <h3>Sistema de Partículas Interactivo</h3>
+        <div class="info-section">
+            <p class="info-title">🖱️ Mueve el mouse:</p>
+            <p>Las partículas huyen y cambian de color según la distancia</p>
+        </div>
+        <div class="info-section">
+            <p class="info-title">🖱️ Haz clic:</p>
+            <p>Crea nuevas partículas con efecto de gravedad</p>
+        </div>
+        <div class="info-section">
+            <p class="info-title">✨ Efectos visuales:</p>
+            <p>Conexiones dinámicas entre partículas cercanas</p>
+        </div>
+        <div class="stats">
+            <p id="particleCount">Partículas: 80</p>
+            <p>Tecnología: Vanilla JavaScript + Canvas API</p>
+        </div>
+    </div>
+
+    <!-- Controles -->
+    <div class="controls">
+        <button id="pauseBtn" class="btn">⏸ Pausar</button>
+        <button id="resetBtn" class="btn">🔄 Reiniciar</button>
+        <button id="infoBtn" class="btn">ℹ Info</button>
+    </div>
+
+    <div class="watermark">Canvas API - HTML5 | requestAnimationFrame</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
